@@ -121,7 +121,13 @@ CSS custom properties on `:root`; never hardcode these values:
 - `--color-concrete: #3A3A3A`
 - `--color-paper: #F2F0EB`
 - `--color-coral: #FF5A4E`
+- `--color-ink: #141414` (text on coral)
 - Coral is for buttons, borders and large headings only, never body text.
+- Contrast rules (measured, WCAG AA):
+  - Coral (#FF5A4E) is allowed ONLY on dark (concrete) backgrounds: large headings,
+    borders, focus outlines. NEVER coral text or outlines on paper (2.7:1 fails).
+  - Coral buttons use `--color-ink` text (≈6:1), never white (≈3.1:1 fails).
+  - Focus outline: concrete on light sections, coral on dark sections.
 - Fonts: headings `"Archivo"` (uppercase, one web font), body = system font stack.
 - Breakpoints: mobile-first; `min-width: 48em` and `64em` only.
 
