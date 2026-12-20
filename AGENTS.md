@@ -124,8 +124,9 @@ CSS custom properties on `:root`; never hardcode these values:
 - `--color-ink: #141414` (text on coral)
 - Coral is for buttons, borders and large headings only, never body text.
 - Contrast rules (measured, WCAG AA):
-  - Coral (#FF5A4E) is allowed ONLY on dark (concrete) backgrounds: large headings,
-    borders, focus outlines. NEVER coral text or outlines on paper (2.7:1 fails).
+  - Coral (#FF5A4E) on concrete (#3A3A3A) is 3.7:1 — allowed ONLY for LARGE text
+    (≥ 1.5rem regular or ≥ 1.2rem bold), borders, dots and outlines. NEVER coral text
+    at normal size on any background. NEVER coral text or outlines on paper (2.7:1 fails).
   - Coral buttons use `--color-ink` text (≈6:1), never white (≈3.1:1 fails).
   - Focus outline: concrete on light sections, coral on dark sections.
 - Fonts: headings `"Archivo"` (uppercase, one web font), body = system font stack.
