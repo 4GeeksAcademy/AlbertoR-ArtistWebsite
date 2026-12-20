@@ -84,6 +84,23 @@ Use identical classes in every instance. BEM naming.
 
 No other button styles.
 
+### Show titles
+
+Show titles are not translated; only parenthetical notes are:
+`Concreto <span class="show-card__note"><span lang="en">(world premiere)</span><span lang="es">(estreno mundial)</span></span>`
+
+### Free shows
+
+Instead of a ticket link, use `<p class="show-card__free">` with
+"Free entry / Entrada libre". Never an `<a>` without `href`.
+
+### Date ranges
+
+Two `<time>` elements:
+- English: `<time datetime="2027-03-19">March 19</time>–<time datetime="2027-03-21">21, 2027</time>`
+- Spanish: `<time datetime="2027-03-19">19</time>–<time datetime="2027-03-21">21 de marzo de 2027</time>`
+- Single dates: one `<time>` element.
+
 ## Bilingual pattern (CSS only, no JS)
 
 - English is the default.
