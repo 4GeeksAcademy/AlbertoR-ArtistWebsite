@@ -79,10 +79,7 @@ Use identical classes in every instance. BEM naming.
 
 ```html
 <a class="button">text</a>
-<a class="button button--outline">text</a>
 ```
-
-No other button styles.
 
 ### Show titles
 

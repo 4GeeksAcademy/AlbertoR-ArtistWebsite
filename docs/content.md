@@ -56,7 +56,7 @@
 
 ## Footer
 
-- Instagram: https://www.instagram.com/valeriamontiel.danza (placeholder)
+- Instagram: https://www.instagram.com/
 - Email: contacto@example.com
 - Photo credits: Ahmad Odeh, Leila de Haan and Gang Hao on Unsplash (link each name to https://unsplash.com)
 - "© 2026 Valeria Montiel · Fictional artist · 4Geeks Academy project" / "© 2026 Valeria Montiel · Artista ficticia · Proyecto de 4Geeks Academy"
