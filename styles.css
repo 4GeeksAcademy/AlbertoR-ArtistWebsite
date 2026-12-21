@@ -106,18 +106,6 @@ h3 { font-size: var(--h3-size); }
    4  Utilities
    ======================================================================== */
 
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  padding: 0;
-  border: 0;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-}
-
 .skip-link {
   position: absolute;
   top: 0;
@@ -572,6 +560,7 @@ body:has(#lang-es:checked) [lang="en"]:not(.lang-toggle__label) {
   align-items: center;
 }
 
+.visually-hidden,
 .lang-toggle input[type="radio"] {
   position: absolute;
   width: 1px;
@@ -580,7 +569,7 @@ body:has(#lang-es:checked) [lang="en"]:not(.lang-toggle__label) {
   padding: 0;
   border: 0;
   overflow: hidden;
-  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
   white-space: nowrap;
 }
 
@@ -718,28 +707,5 @@ input:focus-visible + .lang-toggle__label {
   .section figure:hover img,
   .section figure:focus-within img {
     transform: scale(1.03);
-  }
-
-  /* ---------- 11.6 Scroll reveal (bonus) ---------- */
-
-  @supports (animation-timeline: view()) {
-
-    .section > .section__inner > h2,
-    .timeline__item {
-      animation: reveal-fade-up var(--duration-slow) var(--ease-out) forwards;
-      animation-timeline: view();
-      animation-range: entry 0% entry 25%;
-    }
-
-    @keyframes reveal-fade-up {
-      from {
-        opacity: 0;
-        transform: translateY(1.5rem);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
   }
 }
