@@ -1,41 +1,62 @@
-# HTML Hello
+# Valeria Montiel · Principal Ballet Dancer
 
-The most basic boilerplate for any 4Geeks Academy student, start your very first website from scratch.
+Single-page landing website for Valeria Montiel, a fictional principal ballet dancer based in Mexico City. Built as a 4Geeks Academy project.
 
-> There is a video tutorial on [how to use this template to create your very first website here](https://youtu.be/dfbDCMu_p-0).
+**Live site:** [https://4geeksacademy.github.io/AlbertoR-ArtistWebsite/](https://4geeksacademy.github.io/AlbertoR-ArtistWebsite/)
 
-## What to do next?
+## Screenshot
 
-Create an `index.html` file with the [basic HTML structure](http://4geeks.com/lesson/what-is-html-learn-html#page-structure) and see it live by running a web-server using the following command:
+![Hero of the site](docs/screenshot.webp)
+
+## Sections
+
+- **Hero** — name, subtitle, tagline, call-to-action button
+- **About me** — biography (English / Español)
+- **Career** — timeline from 2008 to 2025 (7 milestones)
+- **Upcoming shows** — 3 show cards with dates, venues and ticket links
+
+## Stack
+
+- HTML5 + CSS3 only
+- No JavaScript (except one `<script type="application/ld+json">` for Schema.org)
+- No frameworks, libraries or build tools
+- Flexbox layout; mobile-first responsive design (48em, 64em breakpoints)
+
+## Features
+
+- **Bilingual** (CSS-only toggle via `body:has()` — no JS required)
+- **Accessibility:** skip link, landmarks, `:focus-visible` outlines, WCAG AA contrast, `prefers-reduced-motion` support
+- **Touch targets** ≥44×44px on all interactive elements
+- **Performance:** self-hosted WOFF2 font, WebP images with srcset/sizes, lazy loading, only transform and opacity animated (zero CLS)
+
+## SEO & Schema.org
+
+- Open Graph and Twitter Card meta tags
+- Canonical URL, theme-color, description
+- JSON-LD `@graph` with 6 items: Person, WebSite, CreativeWork, 3× DanceEvent
+- Favicon SVG (custom "VM" monogram)
+- GitHub Pages friendly (`.nojekyll`)
+
+## Performance
+
+**PageSpeed score: 100 / 100 / 100 / 100** (mobile + desktop, as of 2026-12-20)
+
+## How to run locally
 
 ```bash
-$ pip3 install flask && python3 server.py
+python3 -m http.server 3000
 ```
 
-- You can create as many HTML files as you want.
-- You can also create CSS files and import them into your website using a `<link>` tag placed between the `<head></head>` tags, like this:
+Open http://localhost:3000 in your browser.
 
-```html
-<head>
-  ...
-  <link rel="stylesheet" type="text/css" href="styles.css">
-  ...
-</head>
-```
+## Credits
 
-- If you want to use Tailwind CSS, add it optionally via the official Tailwind CSS v4 CDN inside the same `<head>`:
+- **Photos:** Ahmad Odeh, Leila de Haan and Gang Hao on [Unsplash](https://unsplash.com)
+- **Font:** [Archivo](https://fonts.google.com/specimen/Archivo) (OFL-1.1 license)
+- **Template:** Initial boilerplate by [4Geeks Academy](https://4geeksacademy.com/)
 
-```html
-<head>
-  ...
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link rel="stylesheet" type="text/css" href="styles.css">
-  ...
-</head>
-```
+---
 
-### Contributors
+*Valeria Montiel is a fictional artist. This is a project for educational purposes.*
 
-This template was built as part of the [Full Stack Developer course](https://4geeksacademy.com/us/coding-bootcamps/part-time-full-stack-developer) at [4Geeks Academy Coding Bootcamp](https://4geeksacademy.com/us/coding-bootcamp) by [Alejandro Sanchez](https://twitter.com/alesanchezr) and [many other contributors](https://github.com/4GeeksAcademy/html-hello/graphs/contributors).
-
-You can find other templates and resources like this at the [school's GitHub page](https://github.com/4geeksacademy/).
+*Built with AI assistance and verified by me.*
